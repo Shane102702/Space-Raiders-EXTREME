@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{a592389f-7f88-4513-ab79-8189629f827a}</ProjectGuid>
+    <RootNamespace>SpaceRaidersEXTREME</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <CopyCppRuntimeToOutputDir>true</CopyCppRuntimeToOutputDir>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>C:\Users\Shane Vest\SDL3-devel-3.4.12-VC\SDL3-3.4.12\include;C:\Users\Shane Vest\SDL3_image\x86_64-w64-mingw32\include;C:\Users\Shane Vest\SDL_ttf\include;C:\Users\Shane Vest\SDL3_mixer-devel-3.2.4-VC\SDL3_mixer-3.2.4\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <LanguageStandard>stdcpp23</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>C:\Users\Shane Vest\SDL3-devel-3.4.12-VC\SDL3-3.4.12\lib\x64;C:\Users\Shane Vest\SDL3_mixer-devel-3.2.4-VC\SDL3_mixer-3.2.4\lib\x64;C:\Users\Shane Vest\SDL3_image\x86_64-w64-mingw32\lib;C:\Users\Shane Vest\SDL_ttf\lib\x64;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>SDL3.lib;libSDL3_image.dll.a;SDL3_ttf.lib;SDL3_mixer.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>C:\Users\Shane Vest\SDL3-devel-3.4.12-VC\SDL3-3.4.12\include;C:\Users\Shane Vest\SDL3_image\x86_64-w64-mingw32\include;C:\Users\Shane Vest\SDL_ttf\include;C:\Users\Shane Vest\SDL3_mixer-devel-3.2.4-VC\SDL3_mixer-3.2.4\include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <LanguageStandard>stdcpp23</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>C:\Users\Shane Vest\SDL3-devel-3.4.12-VC\SDL3-3.4.12\lib\x64;C:\Users\Shane Vest\SDL3_mixer-devel-3.2.4-VC\SDL3_mixer-3.2.4\lib\x64;C:\Users\Shane Vest\SDL3_image\x86_64-w64-mingw32\lib;C:\Users\Shane Vest\SDL_ttf\lib\x64;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>SDL3.lib;libSDL3_image.dll.a;SDL3_ttf.lib;SDL3_mixer.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="Asteroid.cpp" />
+    <ClCompile Include="DisplayPoints.cpp" />
+    <ClCompile Include="Enemy.cpp" />
+    <ClCompile Include="CollisionHandler.cpp" />
+    <ClCompile Include="FileSave.cpp" />
+    <ClCompile Include="GameScreen.cpp" />
+    <ClCompile Include="Healer.cpp" />
+    <ClCompile Include="Explosion.cpp" />
+    <ClCompile Include="HealthBar.cpp" />
+    <ClCompile Include="HighScoreScreen.cpp" />
+    <ClCompile Include="InputHandler.cpp" />
+    <ClCompile Include="InvincibilityPowerUp.cpp" />
+    <ClCompile Include="InvincibilityPowerUp.h" />
+    <ClCompile Include="Item.cpp" />
+    <ClCompile Include="Menu.cpp" />
+    <ClCompile Include="PauseScreen.cpp" />
+    <ClCompile Include="SolarSystem.cpp" />
+    <ClCompile Include="SoundMixer.cpp" />
+    <ClCompile Include="SpaceBackground.cpp" />
+    <ClCompile Include="PlayerLazer.cpp" />
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="Player.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Asteroid.h" />
+    <ClInclude Include="DisplayPoints.h" />
+    <ClInclude Include="Enemy.h" />
+    <ClInclude Include="CollisionHandler.h" />
+    <ClInclude Include="FileSave.h" />
+    <ClInclude Include="GameScreen.h" />
+    <ClInclude Include="Healer.h" />
+    <ClInclude Include="Explosion.h" />
+    <ClInclude Include="HealthBar.h" />
+    <ClInclude Include="HighScoreScreen.h" />
+    <ClInclude Include="InputHandler.h" />
+    <ClInclude Include="Item.h" />
+    <ClInclude Include="Menu.h" />
+    <ClInclude Include="PauseScreen.h" />
+    <ClInclude Include="resource.h" />
+    <ClInclude Include="SolarSystem.h" />
+    <ClInclude Include="SoundMixer.h" />
+    <ClInclude Include="SpaceBackground.h" />
+    <ClInclude Include="PlayerLazer.h" />
+    <ClInclude Include="Player.h" />
+    <ClInclude Include="resource2.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <Media Include="..\x64\Release\Sounds\critical_health.wav" />
+    <Media Include="..\x64\Release\Sounds\enemy_shot_down.wav" />
+    <Media Include="..\x64\Release\Sounds\health_point_gained.wav" />
+    <Media Include="..\x64\Release\Sounds\im_invincible.wav" />
+    <Media Include="..\x64\Release\Sounds\laser.wav" />
+    <Media Include="..\x64\Release\Sounds\menu_theme.wav" />
+    <Media Include="..\x64\Release\Sounds\option_selection.wav" />
+    <Media Include="..\x64\Release\Sounds\pause_sound.wav" />
+  </ItemGroup>
+  <ItemGroup>
+    <Font Include="..\x64\Release\Fonts\ConnectionIi-2wj8.otf" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="..\Debug\Bitmaps\Backgrounds\space_background.bmp" />
+    <Image Include="..\Debug\Bitmaps\Backgrounds\space_raiders_menu_art.bmp" />
+    <Image Include="..\Debug\Bitmaps\healthbar.bmp" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>
